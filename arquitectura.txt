@@ -1,0 +1,30 @@
+INVENTARIO/
+|_ App/
+|   |_ .htaccess
+|   |_ Config/
+|   |   |_ Database.php # conexion a MYSQL
+|   |   |_ Config.php # Define rutas globales
+|   |_ Controllers/
+|   |   |_ Admin/
+|   |   |   |_ PanelController.php
+|   |   |   |_ ProductoController.php
+|   |   |_ LoginController.php
+|   |_ Models/
+|   |   |_ Producto.php
+|   |   |_ Auth.php
+|   |_ Views/
+|       |_ Auth/
+|       |   |_ Login.php # Para hacer login e ingresar al panel
+|       |_ Dashboard/
+|           |_ Admin/
+|               |_ Panel.php # Panel de administracion
+|               |_ Modulos/
+|                   |_ Productos/
+|                       |_ Crear_editar.php #formulario para crear y editar
+|                       |_ Listado.php # listado  con filtrado
+|                       |_ Reportes.php # resportes con csv 
+|_ assets/
+|   |_ css/ # todos los estilos separados
+|   |_ js/ # todos los js separados pro const(modulos)
+|_ index.php # fron controller - debe ir directo a login
+|_ .htaccess # para ir directo a index.php y para esconder el .php

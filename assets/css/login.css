@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+body {
+  background: radial-gradient(#46bbff, #009dff, #00438b);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  flex: 0 1 300px;
+  background: #ffffff;
+  padding: 20px;
+
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+.container h2 {
+  color: #006ac6;
+  font-weight: bold;
+}
+.container hr {
+  margin-top: -10px;
+  height: 1px;
+  width: 20%;
+  border: none;
+  background: rgb(221, 221, 221);
+}
+
+form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.input-group label {
+  color: #2e2e2e;
+}
+
+.input {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #a3a3a3;
+  outline: 2px solid #ffffff;
+}
+
+.input input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  outline: none;
+
+  padding: 10px;
+  font-size: 15px;
+}
+.input:focus {
+  outline: 2px solid #00438b;
+}
+.input .bi {
+  padding: 10px;
+  /* width: 50px; */
+  /* background: #d4efff; */
+  background: #007bda;
+  color: #ffffff;
+}
+.bi-eye-fill,
+.bi-eye-slash-fill {
+  background: transparent !important;
+  color: #505050 !important;
+}
+
+/* boton de ingresar */
+.btn-login {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-login button {
+  width: 50%;
+  padding: 15px;
+  border: none;
+  background: #0055af;
+  border-radius: 100px;
+  color: #d4efff;
+}
+
+/* mensaje */
+.mensaje {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  display: none;
+}
+
+/* estados */
+.mensaje.error {
+  color: #d93025;
+}
+
+.mensaje.success {
+  color: #188038;
+}
+
+/* focus real */
+.input:focus-within {
+  outline: 2px solid #00438b;
+  border-color: #00438b;
+}
+
+/* botón deshabilitado */
+.btn-login button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

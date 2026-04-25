@@ -1,0 +1,140 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+:root {
+  --color-azul: #20aaf4;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+header {
+  background-color: #fff;
+
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 10px;
+}
+header h2 {
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+nav {
+  background-color: #fff;
+  width: 100%;
+  padding: 10px 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+}
+nav .btn-nav {
+  text-decoration: none;
+  color: #fff;
+  background: var(--color-azul);
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+}
+
+main {
+  width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  overflow: hidden;
+  border: 2px solid #f4f4f4;
+}
+tr {
+  cursor: default;
+}
+th {
+  width: 100px;
+  background: var(--color-azul);
+  color: #fff;
+  padding: 20px;
+}
+td {
+  background: #f9f9f9;
+  color: #292929;
+  padding: 5px;
+  border-bottom: 1px solid #ddd;
+}
+tr:hover td {
+  background: #ffffff;
+}
+.fila-accion {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.fila-accion a {
+  text-decoration: none;
+  width: 100%;
+  border: none;
+  background: var(--color-azul);
+  color: #fff;
+  padding: 10px 5px;
+  border-radius: 10px;
+}
+
+/* soles */
+.soles,
+.letra {
+  text-align: center;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 50px;
+}
+.soles {
+  gap: 50px;
+}
+.letra {
+  padding: 10px;
+  gap: 20px;
+}
+
+.letra span {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.stock-critico {
+  background-color: #ffd6d6 !important;
+  /* background-color: #ff0000 !important; */
+  color: #ff4242;
+}
+.stock-alerta {
+  background-color: #ffdbb0 !important;
+  /* background-color: #ff8c00 !important; */
+  color: #ff8800;
+  /* color: #ffc400; */
+}
+.stock-optimo {
+  background-color: #00c30333 !important;
+  /* background-color: #28a745 !important; */
+  color: #00bc03;
+  /* color: #00ff3c; */
+}
